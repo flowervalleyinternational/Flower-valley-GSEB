@@ -1,0 +1,615 @@
+/* ==========================================================================
+   Skating Room — Preserved Elementor / Woblo Design & Styles (.elementor-9785)
+   ========================================================================== */
+
+.elementor-9785 {
+  --e-global-color-primary: #101828;
+  --e-global-color-secondary: #EDFEFC;
+  --e-global-color-text: #4E535E;
+  --e-global-color-accent: #CE4441;
+  --e-global-color-accentsecondary: #125875;
+  --e-global-color-white: #FFFFFF;
+  --e-global-color-black: #000000;
+  --e-global-color-divider: #1018281A;
+  --e-global-color-darkdivider: #FFFFFF1A;
+  --e-global-color-background: #FEF7EC;
+
+  --e-global-typography-primary-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-primary-font-size: 48px;
+  --e-global-typography-primary-font-weight: 700;
+  --e-global-typography-primary-line-height: 1.2em;
+  --e-global-typography-primary-letter-spacing: -0.02em;
+
+  --e-global-typography-secondary-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-secondary-font-size: 20px;
+  --e-global-typography-secondary-font-weight: 700;
+  --e-global-typography-secondary-line-height: 1.2em;
+  --e-global-typography-secondary-letter-spacing: 0em;
+
+  --e-global-typography-text-font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-text-font-size: 16px;
+  --e-global-typography-text-font-weight: 400;
+  --e-global-typography-text-line-height: 1.6em;
+  --e-global-typography-text-letter-spacing: 0em;
+
+  --e-global-typography-accent-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-accent-font-size: 16px;
+  --e-global-typography-accent-font-weight: 700;
+  --e-global-typography-accent-line-height: 1em;
+  --e-global-typography-accent-letter-spacing: 0em;
+
+  --container-max-width: 1500px;
+
+  overflow-x: clip;
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-text);
+  font-family: var(--e-global-typography-text-font-family);
+  font-size: var(--e-global-typography-text-font-size);
+  font-weight: var(--e-global-typography-text-font-weight);
+  line-height: var(--e-global-typography-text-line-height);
+  letter-spacing: var(--e-global-typography-text-letter-spacing);
+}
+
+@media (max-width: 1440px) {
+  .elementor-9785 {
+    --container-max-width: 1300px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .elementor-9785 {
+    --container-max-width: 1024px;
+    --e-global-typography-primary-font-size: 38px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementor-9785 {
+    --container-max-width: 767px;
+    --e-global-typography-primary-font-size: 26px;
+    --e-global-typography-secondary-font-size: 18px;
+  }
+}
+
+/* ---------- Typography Base inside Elementor 9785 ---------- */
+.elementor-9785 h1,
+.elementor-9785 h2 {
+  color: var(--e-global-color-primary);
+  font-family: var(--e-global-typography-primary-font-family);
+  font-size: var(--e-global-typography-primary-font-size);
+  font-weight: var(--e-global-typography-primary-font-weight);
+  line-height: var(--e-global-typography-primary-line-height);
+  letter-spacing: var(--e-global-typography-primary-letter-spacing);
+}
+
+/* ---------- Elementor Flexbox Container Primitives ---------- */
+.elementor-9785 .e-con {
+  --border-radius: 0;
+  --border-top-width: 0px;
+  --border-right-width: 0px;
+  --border-bottom-width: 0px;
+  --border-left-width: 0px;
+  --border-style: initial;
+  --border-color: initial;
+  --content-width: min(100%, var(--container-max-width, 1500px));
+  --width: 100%;
+  --min-height: initial;
+  --margin-top: 0px;
+  --margin-right: 0px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --padding-top: 10px;
+  --padding-right: 10px;
+  --padding-bottom: 10px;
+  --padding-left: 10px;
+  --position: relative;
+  --z-index: revert;
+  --overflow: visible;
+  --gap: 20px 20px;
+  --row-gap: 20px;
+  --column-gap: 20px;
+  --overlay-opacity: 1;
+  --flex-direction: column;
+  --flex-wrap: nowrap;
+  --align-items: stretch;
+  --justify-content: flex-start;
+  --flex-grow: 0;
+  --flex-shrink: 0;
+  --flex-basis: auto;
+
+  display: var(--display, flex);
+  flex-direction: var(--flex-direction);
+  flex-wrap: var(--flex-wrap);
+  align-items: var(--align-items);
+  justify-content: var(--justify-content);
+  flex: var(--flex-grow) var(--flex-shrink) var(--flex-basis);
+  gap: var(--row-gap) var(--column-gap);
+  width: var(--width);
+  max-width: min(100%, var(--width));
+  min-height: var(--min-height);
+  min-width: 0;
+  position: var(--position);
+  z-index: var(--z-index);
+  overflow: var(--overflow);
+  border-radius: var(--border-radius);
+  border-style: var(--border-style);
+  border-color: var(--border-color);
+  border-width: var(--border-top-width) var(--border-right-width) var(--border-bottom-width) var(--border-left-width);
+  margin: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
+  padding: var(--padding-top) var(--padding-right) var(--padding-bottom) var(--padding-left);
+}
+
+.elementor-9785 > .e-con {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.elementor-9785 .e-con.e-con-boxed {
+  flex-direction: column;
+  align-items: center;
+}
+
+.elementor-9785 .e-con > .e-con-inner {
+  display: var(--display, flex);
+  flex-direction: var(--flex-direction);
+  flex-wrap: var(--flex-wrap);
+  align-items: var(--align-items);
+  justify-content: var(--justify-content);
+  gap: var(--row-gap) var(--column-gap);
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-9785 .e-con::before {
+  content: var(--background-overlay, none);
+  display: block;
+  position: absolute;
+  top: calc(0px - var(--border-top-width));
+  left: calc(0px - var(--border-left-width));
+  width: max(100% + var(--border-left-width) + var(--border-right-width), 100%);
+  height: max(100% + var(--border-top-width) + var(--border-bottom-width), 100%);
+  border-radius: var(--border-radius);
+  opacity: var(--overlay-opacity);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ---------- Breadcrumb Trail ---------- */
+.elementor-9785 .breadcrumb-trail {
+  line-height: 1.3em;
+}
+
+.elementor-9785 .trail-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: center;
+}
+
+.elementor-9785 .trail-items li {
+  font-weight: 600;
+  color: var(--e-global-color-white);
+  display: inline-block;
+}
+
+.elementor-9785 .trail-items li::before {
+  content: '/';
+  margin: 0 8px;
+  font-weight: 600;
+}
+
+.elementor-9785 .trail-items li:first-child::before {
+  display: none;
+}
+
+.elementor-9785 .trail-items li a {
+  color: var(--e-global-color-white);
+  text-decoration: none;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.elementor-9785 .trail-items li a:hover {
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   SECTION 1: Page Header Banner (83e12b6 / a061eae)
+   ========================================================================== */
+.elementor-9785 .elementor-element-83e12b6 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --margin-top: 20px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --margin-right: 0px;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 20px;
+  --padding-right: 20px;
+  --overflow: visible;
+}
+
+@media (min-width: 768px) {
+  .elementor-9785 .elementor-element-83e12b6 {
+    --content-width: 1880px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .elementor-9785 .elementor-element-83e12b6 {
+    --content-width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .elementor-9785 .elementor-element-83e12b6 {
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+  }
+}
+
+.elementor-9785 .elementor-element-a061eae {
+  --display: flex;
+  --border-radius: 20px 20px 20px 20px;
+  --padding-top: 275px;
+  --padding-bottom: 150px;
+  --padding-left: 10px;
+  --padding-right: 10px;
+  --overflow: hidden;
+  --background-overlay: '';
+  position: relative;
+}
+
+.elementor-9785 .elementor-element-a061eae::before {
+  background-color: transparent;
+  background-image: linear-gradient(270deg, #10182800 20.17%, #101828E6 70.2%);
+  z-index: 1;
+}
+
+@media (max-width: 1024px) {
+  .elementor-9785 .elementor-element-a061eae {
+    --border-radius: 0px 0px 0px 0px;
+    --padding-top: 160px;
+    --padding-bottom: 70px;
+    --padding-left: 10px;
+    --padding-right: 10px;
+  }
+}
+
+.elementor-9785 .elementor-element-7483751 {
+  --display: flex;
+  --gap: 10px 10px;
+  --row-gap: 10px;
+  --column-gap: 10px;
+  --overflow: visible;
+}
+
+@media (max-width: 1440px) and (min-width: 768px) {
+  .elementor-9785 .elementor-element-7483751 {
+    --width: 100%;
+  }
+}
+
+.elementor-9785 .elementor-element-b16fd25 {
+  text-align: start;
+}
+
+.elementor-9785 .elementor-element-b16fd25 .elementor-heading-title {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1.1em;
+  letter-spacing: -0.02em;
+  color: var(--e-global-color-white);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .elementor-9785 .elementor-element-b16fd25 .elementor-heading-title {
+    font-size: 54px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementor-9785 .elementor-element-b16fd25 .elementor-heading-title {
+    font-size: 28px;
+  }
+}
+
+/* ==========================================================================
+   SECTION 2: Skating Room Photo Gallery (c1cfbc1 / 8200075 / 5d43563)
+   ========================================================================== */
+.elementor-9785 .elementor-element-c1cfbc1 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --padding-top: 100px;
+  --padding-bottom: 100px;
+  --padding-left: 10px;
+  --padding-right: 10px;
+  --overflow: visible;
+}
+
+@media (max-width: 1024px) {
+  .elementor-9785 .elementor-element-c1cfbc1 {
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 10px;
+    --padding-right: 10px;
+  }
+}
+
+.elementor-9785 .elementor-element-8200075 {
+  --display: flex;
+  --overflow: visible;
+}
+
+.elementor-9785 .elementor-element-5d43563 {
+  width: 100%;
+}
+
+/* Elementor Image Gallery Widget Base */
+.elementor-9785 .elementor-image-gallery .gallery-item {
+  display: inline-block;
+  margin: 0 auto;
+  max-width: 100%;
+  text-align: center;
+  vertical-align: top;
+  width: 100%;
+}
+
+.elementor-9785 .elementor-image-gallery .gallery-item img {
+  margin: 0 auto;
+}
+
+.elementor-9785 .elementor-image-gallery .gallery-item .gallery-caption {
+  margin: 0;
+}
+
+.elementor-9785 .elementor-image-gallery figure img {
+  display: block;
+}
+
+.elementor-9785 .elementor-image-gallery figure figcaption {
+  width: 100%;
+}
+
+.elementor-9785 .gallery-spacing-custom .elementor-image-gallery .gallery-icon {
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .elementor-9785 .elementor-image-gallery .gallery-columns-3 .gallery-item {
+    max-width: 33.33%;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .elementor-9785 .elementor-image-gallery .gallery.gallery-columns-3 .gallery-item {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 479px) {
+  .elementor-9785 .elementor-image-gallery .gallery.gallery-columns-3 .gallery-item {
+    max-width: 100%;
+  }
+}
+
+/* Theme Gallery Layout & Spacing */
+.elementor-9785 .gallery.gallery-columns-3 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.elementor-9785 .elementor-image-gallery .gallery.gallery-columns-3 figure.gallery-item {
+  width: 33.33%;
+}
+
+@media only screen and (max-width: 767px) {
+  .elementor-9785 .elementor-image-gallery .gallery.gallery-columns-3 figure.gallery-item {
+    width: 100%;
+  }
+
+  .elementor-9785 .elementor-element-5d43563 .gallery-item {
+    padding: 0 0 30px 0;
+  }
+
+  .elementor-9785 .elementor-element-5d43563 .gallery {
+    margin: 0 0 -30px 0;
+  }
+}
+
+.elementor-9785 .elementor-element-5d43563 .gallery-item {
+  padding: 0 30px 30px 0;
+}
+
+.elementor-9785 .elementor-element-5d43563 .gallery {
+  margin: 0 -30px -30px 0;
+}
+
+.elementor-9785 .elementor-element-5d43563 .gallery-item img {
+  border-radius: 20px 20px 20px 20px;
+}
+
+.elementor-9785 .elementor-element-5d43563 .gallery-item .gallery-caption {
+  text-align: center;
+}
+
+/* Photo Gallery Aspect Ratio & Shiny Glass Hover Sweep */
+.elementor-9785 .photo-gallery .gallery-item .gallery-icon {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.elementor-9785 .photo-gallery .gallery-item .gallery-icon a {
+  display: block;
+  position: relative;
+  cursor: pointer;
+}
+
+.elementor-9785 .photo-gallery .gallery-item .gallery-icon img {
+  aspect-ratio: 1 / 0.889;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.elementor-9785 .photo-gallery .gallery-item .gallery-icon a::after {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 0%;
+  left: 50%;
+  top: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%) rotate(-45deg);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.elementor-9785 .photo-gallery .gallery-item .gallery-icon a:hover::after {
+  height: 250%;
+  transition: all 600ms linear !important;
+  background-color: transparent;
+}
+
+/* ==========================================================================
+   Lightbox Modal Overlay (Preserves Elementor Lightbox Slideshow Behavior)
+   ========================================================================== */
+.fvis-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(16, 24, 40, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  backdrop-filter: blur(6px);
+}
+
+.fvis-lightbox-content {
+  position: relative;
+  max-width: 1120px;
+  width: 100%;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.fvis-lightbox-img {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  border-radius: 16px;
+  object-fit: contain;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.fvis-lightbox-topbar {
+  position: fixed;
+  top: 18px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+  z-index: 10001;
+  pointer-events: none;
+}
+
+.fvis-lightbox-counter {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  background: rgba(16, 24, 40, 0.7);
+  padding: 8px 14px;
+  border-radius: 999px;
+  pointer-events: auto;
+}
+
+.fvis-lightbox-close,
+.fvis-lightbox-nav {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(16, 24, 40, 0.72);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  pointer-events: auto;
+}
+
+.fvis-lightbox-close:hover,
+.fvis-lightbox-nav:hover {
+  background: #ce4441;
+  border-color: #ce4441;
+}
+
+.fvis-lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10001;
+}
+
+.fvis-lightbox-prev {
+  left: 20px;
+}
+
+.fvis-lightbox-next {
+  right: 20px;
+}
+
+@media (max-width: 640px) {
+  .fvis-lightbox-overlay {
+    padding: 16px;
+  }
+
+  .fvis-lightbox-nav {
+    width: 38px;
+    height: 38px;
+  }
+
+  .fvis-lightbox-prev {
+    left: 10px;
+  }
+
+  .fvis-lightbox-next {
+    right: 10px;
+  }
+}

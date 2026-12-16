@@ -1,0 +1,1009 @@
+/* ==========================================================================
+   Admission Form — Preserved Kiddin / Elementor / Gravity Forms Styles (.elementor-10240)
+   ========================================================================== */
+
+/* ---------- Elementor Kit Global Variables & Base ---------- */
+.post-10240 {
+  --e-global-color-primary: #101828;
+  --e-global-color-secondary: #EDFEFC;
+  --e-global-color-text: #4E535E;
+  --e-global-color-accent: #CE4441;
+  --e-global-color-accentsecondary: #125875;
+  --e-global-color-white: #FFFFFF;
+  --e-global-color-black: #000000;
+  --e-global-color-divider: #1018281A;
+  --e-global-color-darkdivider: #FFFFFF1A;
+  --e-global-color-background: #FEF7EC;
+
+  --e-global-typography-primary-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-primary-font-size: 48px;
+  --e-global-typography-primary-font-weight: 700;
+  --e-global-typography-primary-line-height: 1.2em;
+  --e-global-typography-primary-letter-spacing: -0.02em;
+
+  --e-global-typography-secondary-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-secondary-font-size: 20px;
+  --e-global-typography-secondary-font-weight: 700;
+  --e-global-typography-secondary-line-height: 1.2em;
+  --e-global-typography-secondary-letter-spacing: 0em;
+
+  --e-global-typography-text-font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-text-font-size: 16px;
+  --e-global-typography-text-font-weight: 400;
+  --e-global-typography-text-line-height: 1.6em;
+  --e-global-typography-text-letter-spacing: 0em;
+
+  --e-global-typography-accent-font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --e-global-typography-accent-font-size: 16px;
+  --e-global-typography-accent-font-weight: 700;
+  --e-global-typography-accent-line-height: 1em;
+  --e-global-typography-accent-letter-spacing: 0em;
+
+  --container-max-width: 1500px;
+
+  background-color: var(--e-global-color-white);
+  color: var(--e-global-color-text);
+  font-family: var(--e-global-typography-text-font-family);
+  font-size: var(--e-global-typography-text-font-size);
+  font-weight: var(--e-global-typography-text-font-weight);
+  line-height: var(--e-global-typography-text-line-height);
+  letter-spacing: var(--e-global-typography-text-letter-spacing);
+}
+
+@media (max-width: 1440px) {
+  .post-10240 {
+    --container-max-width: 1300px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .post-10240 {
+    --container-max-width: 1024px;
+    --e-global-typography-primary-font-size: 38px;
+  }
+}
+
+@media (max-width: 767px) {
+  .post-10240 {
+    --container-max-width: 767px;
+    --e-global-typography-primary-font-size: 26px;
+    --e-global-typography-secondary-font-size: 18px;
+  }
+}
+
+/* ---------- Bootstrap-compatible Container / Row Grid ---------- */
+.post-10240 .container {
+  width: 100%;
+  max-width: 1500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+@media only screen and (max-width: 1440px) {
+  .post-10240 .container {
+    max-width: 1300px;
+  }
+}
+
+.post-10240 .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.post-10240 .row > * {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.post-10240 .align-items-center {
+  align-items: center !important;
+}
+
+/* ==========================================================================
+   SECTION 1: Page Header Style (.page-header)
+   ========================================================================== */
+.post-10240 .page-header {
+  position: relative;
+  width: calc(100% - 40px);
+  max-width: 1880px;
+  border-radius: 20px;
+  margin: 20px auto 0;
+  background-color: var(--e-global-color-primary);
+  padding: 285px 0 160px;
+  overflow: hidden;
+}
+
+.post-10240 .page-header .container {
+  position: relative;
+  z-index: 2;
+}
+
+.post-10240 .page-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(270deg, transparent 33.17%, rgba(16, 24, 40, 0.9) 70.2%);
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.post-10240 .page-header-box {
+  position: relative;
+  z-index: 1;
+  text-align: start;
+}
+
+.post-10240 .page-header-box h1 {
+  font-family: var(--e-global-typography-primary-font-family);
+  font-weight: 700;
+  font-size: 80px !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.1em !important;
+  color: var(--e-global-color-white) !important;
+  margin: 0 0 10px 0;
+  word-wrap: break-word;
+}
+
+.post-10240 .breadcrumb-trail {
+  line-height: 1.3em;
+}
+
+.post-10240 .trail-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: center;
+}
+
+.post-10240 .trail-items li {
+  font-weight: 600;
+  color: var(--e-global-color-white);
+  display: inline-block;
+}
+
+.post-10240 .trail-items li::before {
+  content: '/';
+  margin: 0 8px;
+  font-weight: 600;
+}
+
+.post-10240 .trail-items li:first-child::before {
+  display: none;
+}
+
+.post-10240 .trail-items li a {
+  color: var(--e-global-color-white);
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.post-10240 .trail-items li a:hover {
+  opacity: 0.85;
+}
+
+@media only screen and (max-width: 991px) {
+  .post-10240 .page-header {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    background-attachment: inherit;
+    padding: 170px 0 80px;
+  }
+
+  .post-10240 .page-header-box h1 {
+    font-size: 54px !important;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .post-10240 .page-header-box h1 {
+    font-size: 28px !important;
+  }
+}
+
+/* ==========================================================================
+   SECTION 2: Single Page & Elementor 10240 Container
+   ========================================================================== */
+.post-10240 .page-single-post {
+  padding: 100px 0;
+}
+
+.post-10240 .page-single-post.single-page .post-entry {
+  margin-bottom: 0;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.post-10240 .post-entry::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.post-10240 .post-entry p {
+  margin-bottom: 20px;
+}
+
+.post-10240 .post-entry p:last-child {
+  margin-bottom: 0;
+}
+
+.post-10240 .post-entry h1,
+.post-10240 .post-entry h2,
+.post-10240 .post-entry h3,
+.post-10240 .post-entry h4,
+.post-10240 .post-entry h5,
+.post-10240 .post-entry h6 {
+  font-family: var(--e-global-typography-primary-font-family);
+  font-weight: 700;
+  line-height: 1.2em;
+  letter-spacing: -0.02em;
+  margin: 1em 0 0.7em;
+  color: var(--e-global-color-primary);
+}
+
+.post-10240 .post-entry h2 {
+  font-size: 36px !important;
+}
+
+@media only screen and (max-width: 991px) {
+  .post-10240 .page-single-post {
+    padding: 50px 0;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .post-10240 .post-entry p {
+    margin-bottom: 15px;
+  }
+
+  .post-10240 .post-entry h2 {
+    font-size: 24px !important;
+  }
+}
+
+/* ---------- Elementor Container 43d9ab1 ---------- */
+.elementor-10240 .e-con {
+  --border-radius: 0;
+  --border-top-width: 0px;
+  --border-right-width: 0px;
+  --border-bottom-width: 0px;
+  --border-left-width: 0px;
+  --border-style: initial;
+  --border-color: initial;
+  --content-width: min(100%, var(--container-max-width, 1500px));
+  --width: 100%;
+  --min-height: initial;
+  --margin-top: 0px;
+  --margin-right: 0px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --padding-top: 10px;
+  --padding-right: 10px;
+  --padding-bottom: 10px;
+  --padding-left: 10px;
+  --position: relative;
+  --z-index: revert;
+  --overflow: visible;
+  --gap: 20px 20px;
+  --row-gap: 20px;
+  --column-gap: 20px;
+  --flex-direction: column;
+  --flex-wrap: nowrap;
+  --align-items: stretch;
+  --justify-content: flex-start;
+  --flex-grow: 0;
+  --flex-shrink: 0;
+  --flex-basis: auto;
+
+  display: var(--display, flex);
+  flex-direction: var(--flex-direction);
+  flex-wrap: var(--flex-wrap);
+  align-items: var(--align-items);
+  justify-content: var(--justify-content);
+  flex: var(--flex-grow) var(--flex-shrink) var(--flex-basis);
+  gap: var(--row-gap) var(--column-gap);
+  width: var(--width);
+  max-width: min(100%, var(--width));
+  min-height: var(--min-height);
+  min-width: 0;
+  position: var(--position);
+  z-index: var(--z-index);
+  overflow: var(--overflow);
+  margin: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
+  padding: var(--padding-top) var(--padding-right) var(--padding-bottom) var(--padding-left);
+}
+
+.elementor-10240 > .e-con {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.elementor-10240 .e-con.e-con-boxed {
+  flex-direction: column;
+  align-items: center;
+}
+
+.elementor-10240 .e-con > .e-con-inner {
+  display: var(--display, flex);
+  flex-direction: var(--flex-direction);
+  flex-wrap: var(--flex-wrap);
+  align-items: var(--align-items);
+  justify-content: var(--justify-content);
+  gap: var(--row-gap) var(--column-gap);
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+}
+
+.elementor-10240 .elementor-element.elementor-element-43d9ab1 {
+  --display: flex;
+  overflow: visible;
+}
+
+/* ==========================================================================
+   SECTION 3: Gravity Forms Theme Reset, Foundation & Framework (Form 1)
+   ========================================================================== */
+
+/* Gravity Forms Foundation Variables & Reset */
+.gform-theme--foundation {
+  --gf-form-gap-x: 16px;
+  --gf-form-gap-y: 40px;
+  --gf-form-footer-margin-y-start: 24px;
+  --gf-form-footer-gap: 8px;
+  --gf-field-gap-x: 12px;
+  --gf-field-gap-y: 12px;
+  --gf-field-date-width: 168px;
+  --gf-label-width: 30%;
+  --gf-label-req-gap: 6px;
+}
+
+.gform-theme--foundation *,
+.gform-theme--foundation ::after,
+.gform-theme--foundation ::before {
+  box-sizing: border-box;
+}
+
+.gform-theme--foundation fieldset,
+.gform-theme--foundation legend {
+  background: 0 0;
+  padding: 0;
+}
+
+.gform-theme--foundation fieldset {
+  border: none;
+  display: block;
+  margin: 0;
+}
+
+.gform-theme--foundation legend {
+  margin-inline: 0;
+}
+
+.gform_confirmation_wrapper:focus,
+.gform_wrapper:focus {
+  outline: 0;
+}
+
+.gform-theme--foundation .hidden_sub_label,
+.gform-theme--foundation .screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  word-wrap: normal !important;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+.gform-theme--foundation .gform_validation_container {
+  display: none !important;
+}
+
+.gform-theme--foundation .gfield_visibility_hidden {
+  inset-inline-start: -9999px;
+  position: absolute;
+  visibility: hidden;
+}
+
+/* Gravity Forms Grid & Field Layout */
+.gform-theme--foundation .gform_fields {
+  grid-column-gap: 0;
+  -moz-column-gap: 0;
+  column-gap: 0;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(auto-fill, auto);
+  inline-size: 100%;
+  grid-row-gap: var(--gf-form-gap-y);
+  row-gap: var(--gf-form-gap-y);
+}
+
+.gform-theme--foundation .gfield {
+  grid-column: 1 / -1;
+  min-inline-size: 0;
+}
+
+@media (min-width: 640px) {
+  .gform-theme--foundation .gform_fields {
+    -moz-column-gap: var(--gf-form-gap-x);
+    column-gap: var(--gf-form-gap-x);
+  }
+
+  .gform-theme--foundation .gfield--width-full {
+    grid-column: span 12;
+  }
+
+  .gform-theme--foundation .gfield--width-half {
+    grid-column: span 6;
+  }
+}
+
+.gform-theme--foundation .gform-grid-row {
+  display: flex;
+  flex-flow: row wrap;
+  margin-inline: calc(var(--gf-field-gap-x) * -1 / 2);
+  row-gap: var(--gf-field-gap-y);
+}
+
+.gform-theme--foundation .gform-grid-col {
+  flex: none;
+  inline-size: 100%;
+  padding-inline: calc(var(--gf-field-gap-x) / 2);
+}
+
+.gform-theme--foundation .gform-grid-col.gform-grid-row {
+  inline-size: calc(100% + var(--gf-field-gap-x));
+}
+
+@media (min-width: 640px) {
+  .gform-theme--foundation .gform-grid-col.gform-grid-col--size-auto {
+    flex: 1;
+    inline-size: auto;
+  }
+}
+
+.field_sublabel_above .ginput_complex {
+  align-items: flex-end;
+}
+
+.gform-theme--foundation .ginput_complex label,
+.gform-theme--foundation .ginput_complex legend {
+  display: block;
+}
+
+.gform-theme--foundation .ginput_complex input,
+.gform-theme--foundation .ginput_complex select {
+  inline-size: 100%;
+}
+
+.gform-theme--foundation .gfield input,
+.gform-theme--foundation .gfield select {
+  max-inline-size: 100%;
+}
+
+.gform-theme--foundation .gfield input.large,
+.gform-theme--foundation .gfield select.large {
+  inline-size: 100%;
+}
+
+.gform-theme--foundation .ginput_complex .ginput_container_date {
+  inline-size: 100%;
+}
+
+@media (min-width: 640px) {
+  .gform-theme--foundation .ginput_complex .ginput_container_date {
+    inline-size: 33.33%;
+  }
+}
+
+.gform-theme--foundation .ginput_complex .ginput_container_date label {
+  display: block;
+}
+
+.gform-theme--foundation .gform-field-label:where(:not([class*="gform-field-label--type-"])) {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gf-label-req-gap);
+}
+
+.gform-theme--foundation .gform-field-label:where([class*="gform-field-label--type-"]) {
+  display: inline-block;
+}
+
+.gform-theme--foundation .gform_footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gf-form-footer-gap);
+  margin-block-start: var(--gf-form-footer-margin-y-start);
+}
+
+/* Gravity Forms Framework Tokens */
+.gform-theme--framework {
+  --gf-radius: 3px;
+  --gf-radius-max-sm: 2px;
+  --gf-radius-max-md: 3px;
+  --gf-radius-max-lg: 8px;
+
+  --gf-color-primary: #204ce5;
+  --gf-color-primary-rgb: 32, 76, 229;
+  --gf-color-primary-contrast: #fff;
+  --gf-color-primary-contrast-rgb: 255, 255, 255;
+  --gf-color-primary-darker: #001AB3;
+  --gf-color-primary-lighter: #527EFF;
+  --gf-color-secondary: #fff;
+  --gf-color-secondary-rgb: 255, 255, 255;
+  --gf-color-secondary-contrast: #112337;
+  --gf-color-secondary-contrast-rgb: 17, 35, 55;
+  --gf-color-secondary-darker: #F5F5F5;
+  --gf-color-secondary-lighter: #FFFFFF;
+  --gf-color-out-ctrl-dark: #585e6a;
+  --gf-color-out-ctrl-dark-rgb: 88, 94, 106;
+  --gf-color-out-ctrl-dark-darker: #112337;
+  --gf-color-out-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);
+  --gf-color-out-ctrl-light: rgba(17, 35, 55, 0.1);
+  --gf-color-out-ctrl-light-rgb: 17, 35, 55;
+  --gf-color-out-ctrl-light-darker: rgba(104, 110, 119, 0.35);
+  --gf-color-out-ctrl-light-lighter: #F5F5F5;
+  --gf-color-in-ctrl: #fff;
+  --gf-color-in-ctrl-rgb: 255, 255, 255;
+  --gf-color-in-ctrl-contrast: #112337;
+  --gf-color-in-ctrl-contrast-rgb: 17, 35, 55;
+  --gf-color-in-ctrl-darker: #F5F5F5;
+  --gf-color-in-ctrl-lighter: #FFFFFF;
+  --gf-color-in-ctrl-primary: #204ce5;
+  --gf-color-in-ctrl-primary-rgb: 32, 76, 229;
+  --gf-color-in-ctrl-primary-contrast: #fff;
+  --gf-color-in-ctrl-primary-contrast-rgb: 255, 255, 255;
+  --gf-color-in-ctrl-primary-darker: #001AB3;
+  --gf-color-in-ctrl-primary-lighter: #527EFF;
+  --gf-color-in-ctrl-dark: #585e6a;
+  --gf-color-in-ctrl-dark-rgb: 88, 94, 106;
+  --gf-color-in-ctrl-dark-darker: #112337;
+  --gf-color-in-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);
+  --gf-color-in-ctrl-light: rgba(17, 35, 55, 0.1);
+  --gf-color-in-ctrl-light-rgb: 17, 35, 55;
+  --gf-color-in-ctrl-light-darker: rgba(104, 110, 119, 0.35);
+  --gf-color-in-ctrl-light-lighter: #F5F5F5;
+  --gf-color-danger: #c02b0a;
+  --gf-color-danger-rgb: 192, 43, 10;
+  --gf-color-danger-contrast: #fff;
+  --gf-color-danger-contrast-rgb: 255, 255, 255;
+  --gf-color-success: #399f4b;
+  --gf-color-success-rgb: 57, 159, 75;
+
+  --gf-icon-ctrl-select: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0.292893 0.292893C0.683417 -0.097631 1.31658 -0.097631 1.70711 0.292893L5 3.58579L8.29289 0.292893C8.68342 -0.0976311 9.31658 -0.0976311 9.70711 0.292893C10.0976 0.683417 10.0976 1.31658 9.70711 1.70711L5.70711 5.70711C5.31658 6.09763 4.68342 6.09763 4.29289 5.70711L0.292893 1.70711C-0.0976311 1.31658 -0.0976311 0.683418 0.292893 0.292893Z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");
+
+  --gf-padding-x: 12px;
+  --gf-padding-y: 12px;
+  --gf-label-space-primary: 8px;
+  --gf-label-space-tertiary: 8px;
+  --gf-desc-space: 8px;
+  --gf-transition-duration: 0.15s;
+  --gf-transition-ctrl: var(--gf-transition-duration);
+
+  --gf-font-family-base: initial;
+  --gf-font-style-base: normal;
+  --gf-font-family-primary: var(--gf-font-family-base);
+  --gf-font-size-primary: 14px;
+  --gf-font-style-primary: var(--gf-font-style-base);
+  --gf-font-weight-primary: 400;
+  --gf-letter-spacing-primary: 0;
+  --gf-line-height-primary: 1.5;
+  --gf-font-family-secondary: var(--gf-font-family-base);
+  --gf-font-size-secondary: 14px;
+  --gf-font-style-secondary: var(--gf-font-style-base);
+  --gf-font-weight-secondary: 500;
+  --gf-letter-spacing-secondary: 0;
+  --gf-line-height-secondary: 1.43;
+  --gf-font-family-tertiary: var(--gf-font-family-base);
+  --gf-font-size-tertiary: 13px;
+  --gf-font-style-tertiary: var(--gf-font-style-base);
+  --gf-font-weight-tertiary: 400;
+  --gf-letter-spacing-tertiary: 0;
+  --gf-line-height-tertiary: 1.43;
+
+  --gf-ctrl-bg-color: var(--gf-color-in-ctrl);
+  --gf-ctrl-bg-color-hover: var(--gf-ctrl-bg-color);
+  --gf-ctrl-bg-color-focus: var(--gf-ctrl-bg-color);
+  --gf-ctrl-bg-color-disabled: var(--gf-color-in-ctrl-light-lighter);
+  --gf-ctrl-bg-color-error: var(--gf-ctrl-bg-color);
+  --gf-ctrl-border-color: #686e77;
+  --gf-ctrl-border-color-hover: var(--gf-ctrl-border-color);
+  --gf-ctrl-border-color-focus: var(--gf-color-primary);
+  --gf-ctrl-border-color-disabled: var(--gf-color-in-ctrl-light-darker);
+  --gf-ctrl-border-color-error: var(--gf-color-danger);
+  --gf-ctrl-border-style: solid;
+  --gf-ctrl-border-width: 1px;
+  --gf-ctrl-radius: var(--gf-radius);
+  --gf-ctrl-outline-color: transparent;
+  --gf-ctrl-outline-color-focus: rgba(var(--gf-color-primary-rgb), 0.65);
+  --gf-ctrl-outline-offset: 1px;
+  --gf-ctrl-outline-style: solid;
+  --gf-ctrl-outline-width: 0;
+  --gf-ctrl-outline-width-focus: 3px;
+  --gf-ctrl-color: var(--gf-color-in-ctrl-contrast);
+  --gf-ctrl-color-hover: var(--gf-ctrl-color);
+  --gf-ctrl-color-focus: var(--gf-ctrl-color);
+  --gf-ctrl-color-error: var(--gf-ctrl-color);
+  --gf-ctrl-shadow: 0 1px 4px rgba(18, 25, 97, 0.0779552);
+  --gf-ctrl-appearance: none;
+  --gf-ctrl-size: 38px;
+  --gf-ctrl-padding-x: var(--gf-padding-x);
+  --gf-ctrl-padding-y: 0;
+  --gf-ctrl-transition: var(--gf-transition-ctrl);
+  --gf-ctrl-font-family: var(--gf-font-family-primary);
+  --gf-ctrl-font-size: var(--gf-font-size-primary);
+  --gf-ctrl-font-style: var(--gf-font-style-base);
+  --gf-ctrl-font-weight: var(--gf-font-weight-primary);
+  --gf-ctrl-letter-spacing: var(--gf-letter-spacing-primary);
+  --gf-ctrl-line-height: var(--gf-ctrl-size);
+
+  --gf-ctrl-select-icon: var(--gf-icon-ctrl-select);
+  --gf-ctrl-select-icon-position: calc(100% - var(--gf-ctrl-padding-x)) center;
+  --gf-ctrl-select-icon-size: 10px;
+  --gf-ctrl-select-padding-x: var(--gf-ctrl-padding-x) calc(20px + var(--gf-ctrl-padding-x));
+
+  --gf-ctrl-label-color-primary: #112337;
+  --gf-ctrl-label-font-family-primary: var(--gf-font-family-secondary);
+  --gf-ctrl-label-font-size-primary: var(--gf-font-size-secondary);
+  --gf-ctrl-label-font-style-primary: var(--gf-font-style-secondary);
+  --gf-ctrl-label-font-weight-primary: var(--gf-font-weight-secondary);
+  --gf-ctrl-label-letter-spacing-primary: var(--gf-letter-spacing-secondary);
+  --gf-ctrl-label-line-height-primary: var(--gf-line-height-secondary);
+
+  --gf-ctrl-label-color-tertiary: var(--gf-color-out-ctrl-dark);
+  --gf-ctrl-label-font-family-tertiary: var(--gf-font-family-tertiary);
+  --gf-ctrl-label-font-size-tertiary: var(--gf-font-size-tertiary);
+  --gf-ctrl-label-font-style-tertiary: var(--gf-font-style-tertiary);
+  --gf-ctrl-label-font-weight-tertiary: var(--gf-font-weight-tertiary);
+  --gf-ctrl-label-letter-spacing-tertiary: var(--gf-letter-spacing-tertiary);
+  --gf-ctrl-label-line-height-tertiary: var(--gf-line-height-tertiary);
+
+  --gf-ctrl-label-color-req: var(--gf-color-danger);
+  --gf-ctrl-label-font-family-req: var(--gf-ctrl-label-font-family-primary);
+  --gf-ctrl-label-font-size-req: 12px;
+  --gf-ctrl-label-font-style-req: var(--gf-ctrl-label-font-style-primary);
+  --gf-ctrl-label-font-weight-req: var(--gf-ctrl-label-font-weight-primary);
+  --gf-ctrl-label-letter-spacing-req: var(--gf-ctrl-label-letter-spacing-primary);
+  --gf-ctrl-label-line-height-req: var(--gf-ctrl-label-line-height-primary);
+
+  --gf-ctrl-desc-color: var(--gf-color-out-ctrl-dark);
+  --gf-ctrl-desc-font-family: var(--gf-font-family-tertiary);
+  --gf-ctrl-desc-font-size: var(--gf-font-size-tertiary);
+  --gf-ctrl-desc-font-style: var(--gf-font-style-tertiary);
+  --gf-ctrl-desc-font-weight: var(--gf-font-weight-tertiary);
+  --gf-ctrl-desc-letter-spacing: var(--gf-letter-spacing-tertiary);
+  --gf-ctrl-desc-line-height: var(--gf-line-height-tertiary);
+  --gf-ctrl-desc-color-error: var(--gf-color-danger);
+
+  --gf-form-validation-bg-color: rgba(var(--gf-color-danger-rgb), 0.03);
+  --gf-form-validation-border-color: rgba(var(--gf-color-danger-rgb), 0.25);
+  --gf-form-validation-border-color-focus: var(--gf-color-danger);
+  --gf-form-validation-border-width: 1px;
+  --gf-form-validation-border-style: solid;
+  --gf-form-validation-radius: var(--gf-radius-max-md);
+  --gf-form-validation-shadow: 0 1px 4px rgba(18, 25, 97, 0.0779552);
+  --gf-form-validation-color: var(--gf-color-danger);
+  --gf-form-validation-font-family: var(--gf-font-family-primary);
+  --gf-form-validation-font-size: var(--gf-font-size-primary);
+  --gf-form-validation-line-height: 1.43;
+  --gf-form-validation-gap: 8px;
+  --gf-form-validation-margin-y: 0 var(--gf-form-gap-y);
+  --gf-form-validation-padding-y: 20px;
+  --gf-form-validation-padding-x: 16px;
+  --gf-form-validation-heading-color: var(--gf-form-validation-color);
+  --gf-form-validation-heading-font-family: var(--gf-form-validation-font-family);
+  --gf-form-validation-heading-font-size: var(--gf-form-validation-font-size);
+  --gf-form-validation-heading-font-weight: 500;
+  --gf-form-validation-heading-line-height: var(--gf-form-validation-line-height);
+  --gf-form-validation-heading-gap: 12px;
+  --gf-form-validation-heading-icon-bg-color: rgba(var(--gf-color-danger-rgb), 0.05);
+  --gf-form-validation-heading-icon-border-color: var(--gf-form-validation-border-color);
+  --gf-form-validation-heading-icon-border-width: 2px;
+  --gf-form-validation-heading-icon-border-style: var(--gf-form-validation-border-style);
+  --gf-form-validation-heading-icon-radius: 50%;
+  --gf-form-validation-heading-icon-color: var(--gf-form-validation-heading-color);
+  --gf-form-validation-heading-icon-size: 20px;
+}
+
+/* Framework Input & Select Controls */
+.gform-theme--framework input[type]:where(:not(.gform-text-input-reset):not([type="hidden"])),
+.gform-theme--framework select {
+  --gf-local-appearance: var(--gf-ctrl-appearance);
+  --gf-local-bg-color: var(--gf-ctrl-bg-color);
+  --gf-local-height: var(--gf-ctrl-size);
+  --gf-local-radius: var(--gf-ctrl-radius);
+  --gf-local-border-color: var(--gf-ctrl-border-color);
+  --gf-local-border-width: var(--gf-ctrl-border-width);
+  --gf-local-border-style: var(--gf-ctrl-border-style);
+  --gf-local-border-block-start: var(--gf-local-border-width) var(--gf-local-border-style) var(--gf-local-border-color);
+  --gf-local-border-block-end: var(--gf-local-border-width) var(--gf-local-border-style) var(--gf-local-border-color);
+  --gf-local-border-inline-start: var(--gf-local-border-width) var(--gf-local-border-style) var(--gf-local-border-color);
+  --gf-local-border-inline-end: var(--gf-local-border-width) var(--gf-local-border-style) var(--gf-local-border-color);
+  --gf-local-color: var(--gf-ctrl-color);
+  --gf-local-display: block;
+  --gf-local-font-family: var(--gf-ctrl-font-family);
+  --gf-local-font-size: var(--gf-ctrl-font-size);
+  --gf-local-font-style: var(--gf-ctrl-font-style);
+  --gf-local-font-weight: var(--gf-ctrl-font-weight);
+  --gf-local-letter-spacing: var(--gf-ctrl-letter-spacing);
+  --gf-local-line-height: var(--gf-ctrl-line-height);
+  --gf-local-min-height: auto;
+  --gf-local-outline-color: var(--gf-ctrl-outline-color);
+  --gf-local-outline-offset: var(--gf-ctrl-outline-offset);
+  --gf-local-outline-style: var(--gf-ctrl-outline-style);
+  --gf-local-outline-width: var(--gf-ctrl-outline-width);
+  --gf-local-padding-x: var(--gf-ctrl-padding-x);
+  --gf-local-padding-y: var(--gf-ctrl-padding-y);
+  --gf-local-shadow: var(--gf-ctrl-shadow);
+  --gf-local-transition: var(--gf-ctrl-transition);
+  --gf-local-width: 100%;
+
+  -webkit-appearance: var(--gf-local-appearance);
+  -moz-appearance: var(--gf-local-appearance);
+  appearance: var(--gf-local-appearance);
+  background-color: var(--gf-local-bg-color);
+  block-size: var(--gf-local-height);
+  border-block-end: var(--gf-local-border-block-end);
+  border-block-start: var(--gf-local-border-block-start);
+  border-inline-end: var(--gf-local-border-inline-end);
+  border-inline-start: var(--gf-local-border-inline-start);
+  border-radius: var(--gf-local-radius);
+  box-shadow: var(--gf-local-shadow);
+  color: var(--gf-local-color);
+  display: var(--gf-local-display);
+  font-family: var(--gf-local-font-family);
+  font-size: var(--gf-local-font-size);
+  font-style: var(--gf-local-font-style);
+  font-weight: var(--gf-local-font-weight);
+  inline-size: var(--gf-local-width);
+  letter-spacing: var(--gf-local-letter-spacing);
+  line-height: var(--gf-local-line-height);
+  margin-block: 0;
+  margin-inline: 0;
+  min-block-size: var(--gf-local-min-height);
+  outline-color: var(--gf-local-outline-color);
+  outline-offset: var(--gf-local-outline-offset);
+  outline-style: var(--gf-local-outline-style);
+  outline-width: var(--gf-local-outline-width);
+  padding-block: var(--gf-local-padding-y);
+  padding-inline: var(--gf-local-padding-x);
+  transition: var(--gf-local-transition);
+}
+
+.gform-theme--framework select:where(:not([multiple])) {
+  --gf-local-padding-x: var(--gf-ctrl-select-padding-x);
+  background-image: var(--gf-ctrl-select-icon);
+  background-position: var(--gf-ctrl-select-icon-position);
+  background-repeat: no-repeat;
+  background-size: var(--gf-ctrl-select-icon-size);
+}
+
+.gform-theme--framework .gfield_error input[type]:where(:not(.gform-text-input-reset):not([type="hidden"])),
+.gform-theme--framework .gfield_error select {
+  --gf-local-bg-color: var(--gf-ctrl-bg-color-error);
+  --gf-local-border-color: var(--gf-ctrl-border-color-error);
+  --gf-local-color: var(--gf-ctrl-color-error);
+}
+
+/* Framework Labels */
+.gform-theme--framework .gform-field-label {
+  --gf-local-color: var(--gf-ctrl-label-color-primary);
+  --gf-local-display: flex;
+  --gf-local-font-family: var(--gf-ctrl-label-font-family-primary);
+  --gf-local-font-size: var(--gf-ctrl-label-font-size-primary);
+  --gf-local-font-style: var(--gf-ctrl-label-font-style-primary);
+  --gf-local-font-weight: var(--gf-ctrl-label-font-weight-primary);
+  --gf-local-letter-spacing: var(--gf-ctrl-label-letter-spacing-primary);
+  --gf-local-line-height: var(--gf-ctrl-label-line-height-primary);
+  --gf-local-margin-y: 0;
+  --gf-local-margin-x: 0;
+
+  color: var(--gf-local-color);
+  display: var(--gf-local-display);
+  font-family: var(--gf-local-font-family);
+  font-size: var(--gf-local-font-size);
+  font-style: var(--gf-local-font-style);
+  font-weight: var(--gf-local-font-weight);
+  letter-spacing: var(--gf-local-letter-spacing);
+  line-height: var(--gf-local-line-height);
+  margin-block: var(--gf-local-margin-y);
+  margin-inline: var(--gf-local-margin-x);
+}
+
+.gform-theme--framework .gform-field-label:where(:not([class*="gform-field-label--type-"])) {
+  --gf-local-margin-y: 0 var(--gf-label-space-primary);
+}
+
+.gform-theme--framework .gform-field-label--type-sub {
+  --gf-local-color: var(--gf-ctrl-label-color-tertiary);
+  --gf-local-display: block;
+  --gf-local-font-family: var(--gf-ctrl-label-font-family-tertiary);
+  --gf-local-font-size: var(--gf-ctrl-label-font-size-tertiary);
+  --gf-local-font-style: var(--gf-ctrl-label-font-style-tertiary);
+  --gf-local-font-weight: var(--gf-ctrl-label-font-weight-tertiary);
+  --gf-local-letter-spacing: var(--gf-ctrl-label-letter-spacing-tertiary);
+  --gf-local-line-height: var(--gf-ctrl-label-line-height-tertiary);
+}
+
+.gform-theme--framework .field_sublabel_above .gform-field-label--type-sub {
+  --gf-local-margin-y: 0 var(--gf-label-space-tertiary);
+}
+
+.gform-theme--framework .gform-field-label > .gfield_required {
+  color: var(--gf-ctrl-label-color-req);
+  display: inline-block;
+  font-family: var(--gf-ctrl-label-font-family-req);
+  font-size: var(--gf-ctrl-label-font-size-req);
+  font-style: var(--gf-ctrl-label-font-style-req);
+  font-weight: var(--gf-ctrl-label-font-weight-req);
+  letter-spacing: var(--gf-ctrl-label-letter-spacing-req);
+  line-height: var(--gf-ctrl-label-line-height-req);
+}
+
+/* Framework Descriptions & Validation Messages */
+.gform-theme--framework .gfield_description {
+  --gf-local-color: var(--gf-ctrl-desc-color);
+  --gf-local-font-family: var(--gf-ctrl-desc-font-family);
+  --gf-local-font-size: var(--gf-ctrl-desc-font-size);
+  --gf-local-font-style: var(--gf-ctrl-desc-font-style);
+  --gf-local-font-weight: var(--gf-ctrl-desc-font-weight);
+  --gf-local-letter-spacing: var(--gf-ctrl-desc-letter-spacing);
+  --gf-local-line-height: var(--gf-ctrl-desc-line-height);
+  color: var(--gf-local-color);
+  display: block;
+  font-family: var(--gf-local-font-family);
+  font-size: var(--gf-local-font-size);
+  font-style: var(--gf-local-font-style);
+  font-weight: var(--gf-local-font-weight);
+  letter-spacing: var(--gf-local-letter-spacing);
+  line-height: var(--gf-local-line-height);
+  margin-block-start: var(--gf-desc-space);
+}
+
+.gform-theme--framework .gfield_validation_message {
+  --gf-local-color: var(--gf-ctrl-desc-color-error);
+}
+
+.gform-theme--framework .gform_validation_errors {
+  background-color: var(--gf-form-validation-bg-color);
+  border: var(--gf-form-validation-border-width) var(--gf-form-validation-border-style) var(--gf-form-validation-border-color);
+  border-radius: var(--gf-form-validation-radius);
+  box-shadow: var(--gf-form-validation-shadow);
+  margin-block: var(--gf-form-validation-margin-y);
+  padding-block: var(--gf-form-validation-padding-y);
+  padding-inline: var(--gf-form-validation-padding-x);
+}
+
+.gform-theme--framework .gform_validation_errors:focus {
+  outline: 0 !important;
+}
+
+.gform-theme--framework .gform_validation_errors .gform_submission_error {
+  color: var(--gf-form-validation-heading-color);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--gf-form-validation-heading-font-family);
+  font-size: 16px !important;
+  font-weight: var(--gf-form-validation-heading-font-weight);
+  line-height: var(--gf-form-validation-heading-line-height);
+  gap: var(--gf-form-validation-heading-gap);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .gform-theme--framework .gform_validation_errors .gform_submission_error {
+    align-items: center;
+    flex-direction: row;
+  }
+}
+
+.gform-theme--framework .gform_validation_errors .gform-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--gf-form-validation-heading-icon-size);
+  height: var(--gf-form-validation-heading-icon-size);
+  min-width: var(--gf-form-validation-heading-icon-size);
+  border-radius: var(--gf-form-validation-heading-icon-radius);
+  border: var(--gf-form-validation-heading-icon-border-width) var(--gf-form-validation-heading-icon-border-style) var(--gf-form-validation-heading-icon-border-color);
+  background-color: var(--gf-form-validation-heading-icon-bg-color);
+  color: var(--gf-form-validation-heading-icon-color);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ==========================================================================
+   SECTION 4: Site-Specific Kiddin Overrides on Gravity Forms (Exact Match)
+   ========================================================================== */
+.post-10240 .gform_button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  background-color: var(--e-global-color-accent) !important;
+  font-family: var(--e-global-typography-accent-font-family), Sans-serif !important;
+  font-size: var(--e-global-typography-accent-font-size) !important;
+  font-weight: var(--e-global-typography-accent-font-weight) !important;
+  line-height: var(--e-global-typography-accent-line-height) !important;
+  letter-spacing: var(--e-global-typography-accent-letter-spacing) !important;
+  border-radius: 100px 100px 100px 100px !important;
+  border: none !important;
+  padding: 17px 24px 17px 24px !important;
+  height: 50px !important;
+  color: var(--e-global-color-white) !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.post-10240 .gform_button:hover:not(:disabled) {
+  background-color: var(--e-global-color-primary) !important;
+  color: var(--e-global-color-white) !important;
+}
+
+.post-10240 .gform_button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed !important;
+}
+
+.post-10240 .gfield input,
+.post-10240 .gfield select {
+  padding: 5px 20px 5px 20px !important;
+  width: 100% !important;
+  height: 50px !important;
+  border-radius: 10px 10px 10px 10px !important;
+  color: var(--e-global-color-text) !important;
+}
+
+.post-10240 .gfield select:where(:not([multiple])) {
+  padding-right: 36px !important;
+}
+
+.post-10240 .gfield select:active,
+.post-10240 .gfield select:focus,
+.post-10240 .gfield input:active,
+.post-10240 .gfield input:focus {
+  outline: none !important;
+  border-color: var(--e-global-color-accent) !important;
+}
+
+/* Confirmation Box */
+.post-10240 .gform_confirmation_wrapper {
+  background-color: var(--e-global-color-secondary);
+  border: 1px solid rgba(18, 88, 117, 0.25);
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 24px 0;
+  color: var(--e-global-color-primary);
+}
+
+.post-10240 .gform_confirmation_message {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6em;
+  color: var(--e-global-color-primary);
+}
